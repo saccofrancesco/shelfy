@@ -4,6 +4,9 @@
   "description": "",
   "license": "ISC",
   "author": "",
+  "engines": {
+    "node": "24.24.0"
+  },
   "type": "module",
   "main": "server.js",
   "scripts": {
