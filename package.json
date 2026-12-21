@@ -1,6 +1,9 @@
 {
   "name": "shelfy",
   "private": true,
+  "engines": {
+    "node": "24.24.0"
+  },
   "scripts": {
     "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\""
   },
