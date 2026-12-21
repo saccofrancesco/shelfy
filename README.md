@@ -2,6 +2,8 @@
 
 ## Setup
 
+Use Node.js `24.24.0` for this project. With nvm, run `nvm use` from the repository root.
+
 Install dependencies in both apps:
 
 ```bash
